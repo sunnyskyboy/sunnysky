@@ -1,44 +1,37 @@
 [
   {
-    "objectID": "posts/welcome/index.html",
-    "href": "posts/welcome/index.html",
-    "title": "Welcome To My Blog",
+    "objectID": "posts/读书/index.html",
+    "href": "posts/读书/index.html",
+    "title": "窗边的小豆豆",
     "section": "",
-    "text": "This is the first post in a Quarto blog. Welcome!\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts."
+    "text": "总是想起那些不好的事情，烂人烂事。\n最近看了窗边的小豆豆这本书。里面的小林校长的教育理念真的让我佩服。 尤其是他费劲心血办的学校被美国飞机烧成废墟之后，淡淡地说，下一次办一所什么样的学校呢？\n我遇到烂人烂事损失了几年时间，总是耿耿于怀。希望有一天也能有小林校长的胸怀！"
   },
   {
-    "objectID": "posts/hello/index.html",
-    "href": "posts/hello/index.html",
-    "title": "给生活留一点空白",
+    "objectID": "posts/读书/index.html#最近好烦啊",
+    "href": "posts/读书/index.html#最近好烦啊",
+    "title": "窗边的小豆豆",
     "section": "",
-    "text": "想给那些一闪而过的念头，找一个可以停留的地方。\n于是有了这个博客。"
-  },
-  {
-    "objectID": "posts/hello/index.html#为什么开始写",
-    "href": "posts/hello/index.html#为什么开始写",
-    "title": "给生活留一点空白",
-    "section": "为什么开始写",
-    "text": "为什么开始写\n我想记录读过的书、学到的东西，以及生活中的小事。\n不必每一篇都有结论，先写下来就好。"
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this blog"
+    "text": "总是想起那些不好的事情，烂人烂事。\n最近看了窗边的小豆豆这本书。里面的小林校长的教育理念真的让我佩服。 尤其是他费劲心血办的学校被美国飞机烧成废墟之后，淡淡地说，下一次办一所什么样的学校呢？\n我遇到烂人烂事损失了几年时间，总是耿耿于怀。希望有一天也能有小林校长的胸怀！"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "记录生活",
     "section": "",
-    "text": "给生活留一点空白\n\n\n\n\n\n今天开始，给自己的文字找一个家。\n\n\n\n\n\n2026年12月10日\n\n\n\n\n\n\n\nPost With Code\n\n\n\n\n\n\n\n\n\n\n\n2026年12月10日\n\n\n\n\n\n\n\nWelcome To My Blog\n\n\n\n\n\n\n\n\n\n\n\n2026年12月7日\n\n\n\n\n\n\n无匹配项"
+    "text": "窗边的小豆豆\n\n\n\n\n\n窗边的小豆豆\n\n\n\n\n\n2026年12月10日\n\n\n\n\n\n\n\n欢迎来到我的博客\n\n\n\n\n\n\n\n\n\n\n\n2026年12月7日\n\n\n\n\n\n\n无匹配项"
   },
   {
-    "objectID": "posts/post-with-code/index.html",
-    "href": "posts/post-with-code/index.html",
-    "title": "Post With Code",
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "关于我",
     "section": "",
-    "text": "This is a post with executable code."
+    "text": "这是一个分享我自己心情的空间"
+  },
+  {
+    "objectID": "posts/欢迎/index.html",
+    "href": "posts/欢迎/index.html",
+    "title": "欢迎来到我的博客",
+    "section": "",
+    "text": "这是我用quarto写的网页。欢迎大家有空来逛逛！"
   }
 ]

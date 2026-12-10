@@ -13,5 +13,11 @@
   },
   "posts/hello/index.qmd": {
     "index.html": "49bdbbcd"
+  },
+  "posts/欢迎/index.qmd": {
+    "index.html": "c99b7e17"
+  },
+  "posts/读书/index.qmd": {
+    "index.html": "d532d280"
   }
 }
