@@ -1,0 +1,30 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "sunnysky"
+  site-url: "https://sunnyskyboy.github.io/sunnysky/"
+  description: "写下自己的生活"
+  navbar:
+    background: white
+    left: 
+      - href: index.qmd
+        text: 文章
+      - href: about.qmd 
+        text: 关于我
+    right:
+      - about.qmd
+      - icon: github
+        href: https://github.com/
+format:
+  html:
+    theme:
+      - litera
+    css: styles.css
+    toc: false
+
+lang: zh-CN
+
+
+

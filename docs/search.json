@@ -1,0 +1,44 @@
+[
+  {
+    "objectID": "posts/welcome/index.html",
+    "href": "posts/welcome/index.html",
+    "title": "Welcome To My Blog",
+    "section": "",
+    "text": "This is the first post in a Quarto blog. Welcome!\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts."
+  },
+  {
+    "objectID": "posts/hello/index.html",
+    "href": "posts/hello/index.html",
+    "title": "给生活留一点空白",
+    "section": "",
+    "text": "想给那些一闪而过的念头，找一个可以停留的地方。\n于是有了这个博客。"
+  },
+  {
+    "objectID": "posts/hello/index.html#为什么开始写",
+    "href": "posts/hello/index.html#为什么开始写",
+    "title": "给生活留一点空白",
+    "section": "为什么开始写",
+    "text": "为什么开始写\n我想记录读过的书、学到的东西，以及生活中的小事。\n不必每一篇都有结论，先写下来就好。"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this blog"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "记录生活",
+    "section": "",
+    "text": "给生活留一点空白\n\n\n\n\n\n今天开始，给自己的文字找一个家。\n\n\n\n\n\n2026年12月10日\n\n\n\n\n\n\n\nPost With Code\n\n\n\n\n\n\n\n\n\n\n\n2026年12月10日\n\n\n\n\n\n\n\nWelcome To My Blog\n\n\n\n\n\n\n\n\n\n\n\n2026年12月7日\n\n\n\n\n\n\n无匹配项"
+  },
+  {
+    "objectID": "posts/post-with-code/index.html",
+    "href": "posts/post-with-code/index.html",
+    "title": "Post With Code",
+    "section": "",
+    "text": "This is a post with executable code."
+  }
+]

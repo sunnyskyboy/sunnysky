@@ -1,0 +1,43 @@
+/* css styles */
+body {
+  background: #fff;
+  color: #282828;
+  font-family: Georgia, "Noto Serif SC", "SimSun", serif;
+  font-size: 18px;
+  line-height: 1.9;
+}
+
+#quarto-content {
+  --quarto-body-content-width: 760px;
+}
+
+.navbar {
+  border-bottom: 1px solid #ececec;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.navbar-brand {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+h1, h2, h3 {
+  color: #222;
+  line-height: 1.5;
+}
+
+a {
+  color: #9a3f46;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.quarto-listing .quarto-post {
+  padding-top: 32px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid #ececec;
+}
