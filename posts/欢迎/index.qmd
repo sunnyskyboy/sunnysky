@@ -7,6 +7,5 @@ categories: [欢迎]
 
 这是我用quarto写的网页。欢迎大家有空来逛逛！
 
-![](thumbnail.jpg)
 
 

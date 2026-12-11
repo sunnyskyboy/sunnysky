@@ -1,5 +1,5 @@
 ---
-title: "记录生活"
+title: "生活教会了我什么？"
 listing:
   contents: posts
   sort: "date desc"
