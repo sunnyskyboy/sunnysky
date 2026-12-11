@@ -4,7 +4,7 @@ project:
 
 website:
   title: "sunnysky"
-  site-url: "https://sunnyskyboy.github.io/sunnysky/"
+  site-url: "https://sunnyskyboy.github.io/"
   description: "写下自己的生活"
   navbar:
     background: white

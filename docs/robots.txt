@@ -1,1 +1,1 @@
-Sitemap: https://sunnyskyboy.github.io/sunnysky/sitemap.xml
+Sitemap: https://sunnyskyboy.github.io/sitemap.xml
